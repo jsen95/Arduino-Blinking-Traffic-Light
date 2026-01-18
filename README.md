@@ -4,4 +4,4 @@ Simple blinking traffic light made with an Arduino UNO, push button, potentiomet
 
 Pressing the push button makes the traffic light go from red to green.
 
-![schematic](blinking_traffic_light.png)
+![schematic](blinking_traffic_light.PNG)
